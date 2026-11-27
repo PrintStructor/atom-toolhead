@@ -3,7 +3,16 @@
 # Third-party parts
 
 The STEP assemblies in `CAD/` contain third-party parts so you can check the fit. They belong to their makers and are
-not covered by this repository's license. The STL files contain only printed parts of the ATOM project.
+not covered by this repository's license. The STL files contain printed parts of the ATOM project, with one
+exception listed below.
+
+## Third-party STL files
+
+| File | Author / source | License |
+|---|---|---|
+| `STL/ATOM TOOLHEAD/[optional]_filament_switch_housing_sherpa_mini_a3.stl` | <!-- TODO: author + link --> | <!-- TODO --> |
+
+## Third-party parts in the STEP files
 
 | Part | Maker / source | In file |
 |---|---|---|
