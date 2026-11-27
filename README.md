@@ -96,4 +96,5 @@ See [CREDITS.md](CREDITS.md). Third-party parts in the STEP assemblies are liste
 
 ## License
 
-[GPL-3.0](LICENSE). Third-party parts in the STEP files keep their own licenses, see [NOTICE.md](NOTICE.md).
+[GPL-3.0](LICENSE). Third-party parts keep their own licenses, see [NOTICE.md](NOTICE.md) – this includes one STL
+(the optional Sherpa Mini filament switch housing, CC BY-NC-SA 4.0).

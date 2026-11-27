@@ -10,7 +10,10 @@ exception listed below.
 
 | File | Author / source | License |
 |---|---|---|
-| `STL/ATOM TOOLHEAD/[optional]_filament_switch_housing_sherpa_mini_a3.stl` | <!-- TODO: author + link --> | <!-- TODO --> |
+| `STL/ATOM TOOLHEAD/[optional]_filament_switch_housing_sherpa_mini_a3.stl` | demitrix – [Sherpa Mini filament sensor](https://www.printables.com/model/943370-sherpa-mini-filament-sensor) (Printables), based on the [Sherpa Mini](https://github.com/Annex-Engineering/Sherpa_Mini-Extruder) by Annex Engineering | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+
+This file is **not** covered by the GPL-3.0 of this repository. It keeps its own license: no commercial use,
+attribution required, and changes must be shared under the same license.
 
 ## Third-party parts in the STEP files
 
