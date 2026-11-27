@@ -88,4 +88,4 @@ See [CREDITS.md](CREDITS.md). Third-party parts in the STEP assemblies are liste
 
 ## License
 
-<!-- TODO: license still to be decided -->
+[GPL-3.0](LICENSE). Third-party parts in the STEP files keep their own licenses, see [NOTICE.md](NOTICE.md).
