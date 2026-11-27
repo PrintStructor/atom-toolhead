@@ -1,0 +1,6 @@
+.DS_Store
+# Only STEP and STL belong here, no native Fusion files
+*.f3d
+*.f3z
+# The export with the Fysetc CNC shuttle must not be uploaded
+*with CNC Shuttle*
