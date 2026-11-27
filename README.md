@@ -75,7 +75,7 @@ klipper/                               pointer to the Klipper configuration
 |---|---|
 | `[optional]_` | alternative or add-on part, only print it if you need it |
 | `[opaque]_` | print in an opaque filament |
-| `[diffus_` | print in a diffuse (light-transmitting) filament <!-- TODO: confirm, rename to [diffuse]_ ? --> |
+| `[translucent]_` | print in a translucent filament, so the logo LED shines through |
 
 **Tool number:** `STL/ATOM TOOLHEAD/0.stl` … `6.stl` are the covers for the back-lit logo LED, one per tool number.
 Print the one that matches the tool.

@@ -11,4 +11,4 @@
 ## Colours
 
 - `[opaque]_` parts: opaque filament
-- `[diffus_` parts: diffuse, light-transmitting filament (for the back-lit logo)
+- `[translucent]_` parts: translucent filament, so the logo LED shines through
