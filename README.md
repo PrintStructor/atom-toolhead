@@ -77,6 +77,9 @@ klipper/                               pointer to the Klipper configuration
 | `[opaque]_` | print in an opaque filament |
 | `[diffus_` | print in a diffuse (light-transmitting) filament <!-- TODO: confirm, rename to [diffuse]_ ? --> |
 
+**Tool number:** `STL/ATOM TOOLHEAD/0.stl` … `6.stl` are the covers for the back-lit logo LED, one per tool number.
+Print the one that matches the tool.
+
 **Dock with or without KNOMI:** print `TOP 2020.stl` for the plain dock, or `[optional]_TOP 2020 KNOMI2.stl` plus the
 two `[optional]_KNOMI 2 …` parts for the KNOMI version.
 
