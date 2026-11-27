@@ -40,6 +40,11 @@ ATOM is a compact toolhead for tool-changing VORON printers. It runs on the **St
 - Optional KNOMI 2 display per dock
 - Silicone nozzle wiper
 
+## Gallery
+
+<!-- TODO: renders from the film pipeline (toolhead, motion, dock with/without KNOMI, exploded view) -->
+<!-- | ![Toolhead](docs/images/toolhead.jpg) | ![Motion](docs/images/motion.jpg) | ![Dock](docs/images/dock.jpg) | -->
+
 ## Compatibility
 
 | | |
