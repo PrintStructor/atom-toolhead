@@ -70,7 +70,6 @@ The hardware is the same for the dock with and without KNOMI.
 | 2 | M3 × 16 BHCS | |
 | 10 | M3 heat-set insert (M3 × 5 × 4) | |
 | 2 | Magnet 6 × 3 mm | |
-| 2 | M3 drop-in T-nut for 2020 | |
 
 ## Totals for 6 tools (magnet version, without the Sherpa Mini)
 
@@ -94,4 +93,3 @@ The hardware is the same for the dock with and without KNOMI.
 | 12 | RGB LED, Sequin size |
 | 6 | Silicone parking pad |
 | 6 | PTFE tube 4 mm OD, 37.5 mm |
-| 2 | M3 drop-in T-nut for 2020 |
