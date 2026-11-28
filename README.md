@@ -48,10 +48,10 @@ https://github.com/user-attachments/assets/1596ad11-5953-4502-aec3-9c8f718d6eed
 
 | | | |
 |:-:|:-:|:-:|
-| [![Back-lit ATOM logo](docs/images/badge.jpg)](docs/images/badge.jpg) | [![ATOM toolhead](docs/images/toolhead.jpg)](docs/images/toolhead.jpg) | [![Exploded view](docs/images/exploded.jpg)](docs/images/exploded.jpg) |
-| Back-lit logo | Toolhead | Exploded view |
-| [![Sherpa Mini extruder](docs/images/extruder.jpg)](docs/images/extruder.jpg) | [![Status LED with the tool number](docs/images/tool-number.jpg)](docs/images/tool-number.jpg) | [![Six docks with KNOMI displays](docs/images/docks.jpg)](docs/images/docks.jpg) |
-| Sherpa Mini extruder | Status LED: tool number | Docks with KNOMI |
+| [![Status LED showing the ATOM logo or the tool number](docs/images/status-led.jpg)](docs/images/status-led.jpg) | [![ATOM toolhead](docs/images/toolhead.jpg)](docs/images/toolhead.jpg) | [![Exploded view](docs/images/exploded.jpg)](docs/images/exploded.jpg) |
+| Status LED: ATOM logo or tool number | Toolhead | Exploded view |
+| [![Sherpa Mini extruder](docs/images/extruder.jpg)](docs/images/extruder.jpg) | [![Rear view with the EBB36 CAN board](docs/images/rear.jpg)](docs/images/rear.jpg) | [![Six docks with KNOMI displays](docs/images/docks.jpg)](docs/images/docks.jpg) |
+| Sherpa Mini extruder | Rear with EBB36 CAN | Docks with KNOMI |
 
 ## Compatibility
 
