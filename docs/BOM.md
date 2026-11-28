@@ -20,6 +20,7 @@ printer). Screw lengths are measured from the geometry. BHCS = button head (ISO 
 | 2 | RGB LED, Sequin size | nozzle light, in the grill shell |
 | 3 | Dowel pin 4 × 12 mm, rounded | |
 | 2 | M3 × 12 BHCS | 3010 fan |
+| 3 | M3 × 6 BHCS | grill, from the side |
 | 2 | M3 × 8 FHCS | grill |
 | 2 | M2 × 10 self-tapping screw | |
 | 1 | PTFE tube 4 mm OD, 37.5 mm | |
@@ -32,7 +33,7 @@ printer). Screw lengths are measured from the geometry. BHCS = button head (ISO 
 | STL | `ATOM TC SC Unibody Sherpa 6x3 Magnets.stl` | `[optional]_Atom TC SC Unibody Sherpa FHCS M3.stl` |
 | Magnet 6 × 3 mm | 5 | 2 |
 | M3 heat-set insert (M3 × 5 × 4) | 7 | 6 |
-| Screws | 3 × M3 × 6 BHCS | 3 × M3 × 6 FHCS, included with the Fysetc CNC shuttle |
+| Screws for the mount | – | 3 × M3 × 6 FHCS, included with the Fysetc CNC shuttle |
 
 The magnet version holds the toolhead more firmly on the shuttle.
 
