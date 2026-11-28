@@ -18,7 +18,7 @@ ATOM is a compact toolhead for tool-changing VORON printers. It runs on the **St
 
 ## Film
 
-<!-- TODO: drag out/ATOM_Toolhead_loop_16x9_github.mp4 into the GitHub editor here; GitHub turns it into a player -->
+https://github.com/user-attachments/assets/a7fc4976-e196-4ef9-8850-36c981d45d01
 
 <!-- TODO: full film on YouTube, Motion and Dock films follow -->
 
