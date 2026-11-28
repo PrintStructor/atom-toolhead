@@ -20,7 +20,7 @@ printer). Screw lengths are measured from the geometry. BHCS = button head (ISO 
 | 2 | RGB LED, Sequin size | nozzle light, in the grill shell |
 | 3 | Dowel pin 4 × 12 mm, rounded | |
 | 2 | M3 × 12 BHCS | 3010 fan |
-| 3 | M3 × 6 BHCS | grill, from the side |
+| 3 | M3 × 6 BHCS | behind the dowel pins |
 | 2 | M3 × 8 FHCS | grill |
 | 2 | M2 × 10 self-tapping screw | |
 | 1 | PTFE tube 4 mm OD, 37.5 mm | |
