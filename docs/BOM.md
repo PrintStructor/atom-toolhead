@@ -18,15 +18,23 @@ printer). Screw lengths are measured from the geometry. BHCS = button head (ISO 
 | 1 | OMRON microswitch | tool detection |
 | 1 | WS2812B LED | status LED behind the logo / tool number |
 | 2 | RGB LED, Sequin size | nozzle light, in the grill shell |
-| 5 | Magnet 6 × 3 mm | |
-| 7 | M3 heat-set insert (M3 × 5 × 4) | |
 | 3 | Dowel pin 4 × 12 mm, rounded | |
-| 3 | M3 × 6 BHCS | |
 | 2 | M3 × 12 BHCS | 3010 fan |
 | 2 | M3 × 8 FHCS | grill |
 | 2 | M2 × 10 self-tapping screw | |
 | 1 | PTFE tube 4 mm OD, 37.5 mm | |
-| 1 | Microswitch | only for the optional filament switch housing |
+| 1 | OMRON microswitch | optional, only for the filament switch housing |
+
+**Plus, depending on the mount version:**
+
+| | Magnet version (recommended) | FHCS version |
+|---|---|---|
+| STL | `ATOM TC SC Unibody Sherpa 6x3 Magnets.stl` | `[optional]_Atom TC SC Unibody Sherpa FHCS M3.stl` |
+| Magnet 6 × 3 mm | 5 | 2 |
+| M3 heat-set insert (M3 × 5 × 4) | 7 | 6 |
+| Screws | 3 × M3 × 6 BHCS | 3 × M3 × 6 FHCS, included with the Fysetc CNC shuttle |
+
+The magnet version holds the toolhead more firmly on the shuttle.
 
 ## Sherpa Mini (per tool)
 
@@ -62,7 +70,7 @@ The hardware is the same for the dock with and without KNOMI.
 | 2 | Magnet 6 × 3 mm | |
 | 2 | M3 drop-in T-nut for 2020 | |
 
-## Totals for 6 tools (ATOM parts, without the Sherpa Mini)
+## Totals for 6 tools (magnet version, without the Sherpa Mini)
 
 | Qty | Part |
 |---:|---|
