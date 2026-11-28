@@ -22,7 +22,6 @@ printer). Screw lengths are measured from the geometry. BHCS = button head (ISO 
 | 2 | M3 × 12 BHCS | 3010 fan |
 | 3 | M3 × 6 BHCS | behind the dowel pins |
 | 2 | M3 × 6 BHCS | grill, from the side |
-| 2 | M3 × 8 FHCS | grill |
 | 2 | M2 × 10 self-tapping screw | |
 | 1 | PTFE tube 4 mm OD, 37.5 mm | |
 | 1 | OMRON microswitch | optional, only for the filament switch housing |
@@ -84,7 +83,6 @@ The hardware is the same for the dock with and without KNOMI.
 | 12 | M3 × 30 BHCS |
 | 12 | M3 × 16 SHCS |
 | 12 | M5 × 10 BHCS |
-| 12 | M3 × 8 FHCS |
 | 12 | M2 × 10 self-tapping screw |
 | 18 | Dowel pin 4 × 12 mm |
 | 6 | OMRON microswitch |
