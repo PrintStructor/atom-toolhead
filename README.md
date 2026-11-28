@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/a7fc4976-e196-4ef9-8850-36c981d45d01
 - Sherpa Mini extruder
 - BTT EBB36 CAN toolhead board
 - Bambu Lab hotend
-- Status LEDs and a back-lit ATOM logo
+- Status LEDs behind the logo on top: it shows the ATOM logo or the tool number (covers 0–6)
 - OMRON switch on the extruder for tool detection
 - Weight: ~255 g (measured 253–260 g with hotend, EBB36 and cables)
 
@@ -50,8 +50,8 @@ https://github.com/user-attachments/assets/a7fc4976-e196-4ef9-8850-36c981d45d01
 |:-:|:-:|:-:|
 | [![Back-lit ATOM logo](docs/images/badge.jpg)](docs/images/badge.jpg) | [![ATOM toolhead](docs/images/toolhead.jpg)](docs/images/toolhead.jpg) | [![Exploded view](docs/images/exploded.jpg)](docs/images/exploded.jpg) |
 | Back-lit logo | Toolhead | Exploded view |
-| [![Sherpa Mini extruder](docs/images/extruder.jpg)](docs/images/extruder.jpg) | [![Status LEDs](docs/images/leds.jpg)](docs/images/leds.jpg) | [![Six docks with KNOMI displays](docs/images/docks.jpg)](docs/images/docks.jpg) |
-| Sherpa Mini extruder | Status LEDs | Docks with KNOMI |
+| [![Sherpa Mini extruder](docs/images/extruder.jpg)](docs/images/extruder.jpg) | [![Status LED with the tool number](docs/images/tool-number.jpg)](docs/images/tool-number.jpg) | [![Six docks with KNOMI displays](docs/images/docks.jpg)](docs/images/docks.jpg) |
+| Sherpa Mini extruder | Status LED: tool number | Docks with KNOMI |
 
 ## Compatibility
 
