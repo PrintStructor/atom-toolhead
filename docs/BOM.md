@@ -21,6 +21,7 @@ printer). Screw lengths are measured from the geometry. BHCS = button head (ISO 
 | 3 | Dowel pin 4 × 12 mm, rounded | |
 | 2 | M3 × 12 BHCS | 3010 fan |
 | 3 | M3 × 6 BHCS | behind the dowel pins |
+| 2 | M3 × 6 BHCS | grill, from the side |
 | 2 | M3 × 8 FHCS | grill |
 | 2 | M2 × 10 self-tapping screw | |
 | 1 | PTFE tube 4 mm OD, 37.5 mm | |
@@ -77,7 +78,7 @@ The hardware is the same for the dock with and without KNOMI.
 |---:|---|
 | 82 | M3 heat-set insert |
 | 44 | Magnet 6 × 3 mm |
-| 24 | M3 × 6 BHCS |
+| 36 | M3 × 6 BHCS |
 | 15 | M3 × 8 BHCS |
 | 12 | M3 × 12 BHCS |
 | 2 | M3 × 16 BHCS |
