@@ -1,9 +1,8 @@
-<!-- DRAFT – text and feature list still need approval before publishing -->
-
 # ATOM Toolhead
 
-<!-- TODO: hero loop (MP4) from the ATOM Toolhead film -->
-<!-- ![ATOM Toolhead](docs/images/hero.gif) -->
+<p align="center">
+  <img src="docs/images/hero.webp" alt="The ATOM toolhead flies apart into its parts" width="100%">
+</p>
 
 **A StealthChanger-compatible toolhead for VORON printers.**
 Created together with Alex from **APDMachine** and developed further by **PrintStructor**.
@@ -17,7 +16,12 @@ Created together with Alex from **APDMachine** and developed further by **PrintS
 ATOM is a compact toolhead for tool-changing VORON printers. It runs on the **StealthChanger** system and fits the
 **Fysetc CNC shuttle**. It has been running in daily use on a 6-tool VORON 2.4.
 
-<!-- TODO: links to the three films (Toolhead, Motion, Dock) -->
+## Film
+
+<!-- TODO: drag out/ATOM_Toolhead_loop_16x9_github.mp4 into the GitHub editor here; GitHub turns it into a player -->
+
+<!-- TODO: full film on YouTube, Motion and Dock films follow -->
+
 
 ## Features
 
@@ -42,8 +46,12 @@ ATOM is a compact toolhead for tool-changing VORON printers. It runs on the **St
 
 ## Gallery
 
-<!-- TODO: renders from the film pipeline (toolhead, motion, dock with/without KNOMI, exploded view) -->
-<!-- | ![Toolhead](docs/images/toolhead.jpg) | ![Motion](docs/images/motion.jpg) | ![Dock](docs/images/dock.jpg) | -->
+| | | |
+|:-:|:-:|:-:|
+| [![Back-lit ATOM logo](docs/images/badge.jpg)](docs/images/badge.jpg) | [![ATOM toolhead](docs/images/toolhead.jpg)](docs/images/toolhead.jpg) | [![Exploded view](docs/images/exploded.jpg)](docs/images/exploded.jpg) |
+| Back-lit logo | Toolhead | Exploded view |
+| [![Sherpa Mini extruder](docs/images/extruder.jpg)](docs/images/extruder.jpg) | [![Status LEDs](docs/images/leds.jpg)](docs/images/leds.jpg) | [![Six docks with KNOMI displays](docs/images/docks.jpg)](docs/images/docks.jpg) |
+| Sherpa Mini extruder | Status LEDs | Docks with KNOMI |
 
 ## Compatibility
 
