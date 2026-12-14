@@ -16,11 +16,27 @@ Created together with Alex from **APDMachine** and developed further by **PrintS
 ATOM is a compact toolhead for tool-changing VORON printers. It runs on the **StealthChanger** system and fits the
 **Fysetc CNC shuttle**. It has been running in daily use on a 6-tool VORON 2.4.
 
-## Film
+## Films
+
+### Toolhead
+
+The toolhead up close: Sherpa Mini, EBB36 CAN, Bambu hotend and the status LED.
 
 https://github.com/user-attachments/assets/1596ad11-5953-4502-aec3-9c8f718d6eed
 
-<!-- TODO: full film on YouTube, Motion and Dock films follow -->
+### Motion
+
+The VORON 2.4 motion system with a tool change: 6 and 9 mm belts, FYSETC CNC shuttle, Beacon probe and CPAP cooling.
+
+https://github.com/user-attachments/assets/ca3ec66f-345c-4820-81f2-c7aa2fa98aac
+
+### Dock
+
+The docks with their KNOMI displays.
+
+https://github.com/user-attachments/assets/c02f7507-dd73-4945-9997-e2f44cab3122
+
+<!-- TODO: films on YouTube -->
 
 
 ## Features
